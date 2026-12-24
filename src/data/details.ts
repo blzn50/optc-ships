@@ -1602,7 +1602,7 @@ export const details: Record<number, ShipInfo> = {
       "Boosts QCK and INT characters' ATK by 1.5x and HP by 1.2x, makes their [RCV] slots have matching slot effects, and if HP is full before attacking, boosts ATK by 1.6x instead.",
       "Boosts QCK and INT characters' ATK by 1.5x and HP by 1.2x, makes their [RCV] slots have matching slot effects, and if HP is full before attacking, boosts ATK by 1.6x instead.",
       "Boosts QCK and INT characters' ATK by 1.6x, HP by 1.2x, makes their [RCV] slots have matching slot effects, boosts their ATK by 1.7x when HP is full at start of attack, and boosts amount of Berries earned by 2x",
-      "Boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, makes their [RCV] slots have matching slot effects, boosts their ATK by approximately 1.85x when HP is full at start of attack, and boosts amount of Berries earned by 3x",
+      "Boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, makes their [RCV] slots have matching slot effects, boosts their ATK by approximately 1.9x when HP is full or less than 50% at start of attack, and boosts amount of Berries earned by 3x",
     ],
     cd: ['-', '-', '-', '-', '-', '-', '-', '-', '-', 11, 11, 11],
     special: [
@@ -1619,18 +1619,20 @@ export const details: Record<number, ShipInfo> = {
       'Heals crew by 10,000 HP and boosts the chain multiplier by +0.8 for 1 turn',
       'Heals crew by 12,500 HP and boosts the chain multiplier by +1.2 for 1 turn',
     ],
-    specialEffect1: 'Reduces Special charge time by 1 turn at start of quest',
-    specialEffect2: 'Heals crew by 2,000 HP at end of turn',
+    specialEffect1:
+      "Reduces Special charge time by 1 turn at start of quest and boosts QCK-type Driven characters' ATK by a further 1.25x",
+    specialEffect2:
+      'Heals crew by 2,000 HP at end of turn [Updated Special] (11 turns): Heals crew by 12,500 HP and boosts the chain multiplier by +1.2 for 1 turn. If chain multiplier is already boosted, extends effect duration by 1 turn and further increases boost by +0.25',
     modification: {
       phase: [1, 2],
       effect: [
-        "Reduces Special charge time by 1 turn at start of quest, boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, makes their [RCV] slots have matching slot effects, boosts their ATK by approximately 1.85x when HP is full at start of attack, and boosts amount of Berries earned by 3x",
-        "Reduces Special charge time by 1 turn at start of quest, boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, makes their [RCV] slots have matching slot effects, boosts their ATK by approximately 1.85x when HP is full at start of attack, heals crew by 2,000 HP at end of turn, and boosts amount of Berries earned by 3x",
+        "Reduces Special charge time by 1 turn at start of quest, boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, boosts QCK-type Driven characters' ATK by a further 1.25x, makes their [RCV] slots have matching slot effects, boosts their ATK by approximately 1.9x when HP is full or less than 50% at start of attack, and boosts amount of Berries earned by 3x",
+        "Reduces Special charge time by 1 turn at start of quest, boosts QCK and INT characters' ATK by 1.7x, HP by 1.35x, boosts QCK-type Driven characters' ATK by a further 1.25x, makes their [RCV] slots have matching slot effects, heals crew by 2,000 HP at end of turn, boosts their ATK by approximately 1.9x when HP is full or less than 50% at start of attack, and boosts amount of Berries earned by 3x",
       ],
       cd: [11, 11],
       special: [
         'Heals crew by 12,500 HP and boosts the chain multiplier by +1.2 for 1 turn',
-        'Heals crew by 12,500 HP and boosts the chain multiplier by +1.2 for 1 turn',
+        'Heals crew by 12,500 HP and boosts the chain multiplier by +1.2 for 1 turn. If chain multiplier is already boosted, extends effect duration by 1 turn and further increases boost by +0.25',
       ],
     },
   },
