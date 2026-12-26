@@ -188,22 +188,22 @@ export const details: Record<number, ShipInfo> = {
       "Boosts Striker characters' ATK by 1.4x, slightly boosts their chance of landing on own type slot, reduces damage taken by 9%, and boosts Striker characters' ATK by 90",
       "Boosts Striker characters' ATK by 1.5x, slightly boosts their chance of landing on own type slot, reduces damage taken by 10%, and boosts Striker characters' ATK by 100",
       "Boosts Striker characters' ATK by 1.5x, slightly boosts their chance of landing on own type slot, reduces damage taken by 15%, and boosts Striker characters' ATK by 300",
-      "Boosts Striker characters' ATK by 1.5x, boosts their chance of landing on own type slot, reduces damage taken by 20%, and boosts Striker characters' ATK by 600",
+      "Boosts Striker characters' ATK by 1.6x, boosts their chance of landing on own type slot, reduces damage taken by 20%, and boosts Striker characters' ATK by 600",
     ],
     specialEffect1:
-      "Reduces Striker characters' Special charge time by 1 turn at start of quest",
+      "Reduces Striker characters' Special charge time by 1 turn at start of quest, and boosts STR-type Striker characters' ATK by a further 1.2x",
     specialEffect2:
-      "Boosts Striker characters' HP by 1.3x [Special] (11 turns): Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, and heals crew by 5,000 HP at end of turn for 3 turns",
+      "Boosts Striker characters' HP by 1.3x, and if crew uses a Special to boost base ATK, extends the duration of that boost by 1 turn and further increases the effect by +250 (stackable with other further raising effects) [Special] (11 turns): Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, heals crew by 5,000 HP at end of turn for 3 turns, and further increases crew's base ATK boost by +250",
     modification: {
       phase: [1, 2],
       effect: [
-        "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.5x, boosts their chance of landing on own type slot, reduces damage taken by 20%, and boosts Striker characters' ATK by 600",
-        "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.5x, HP by 1.3x, boosts their chance of landing on own type slot, reduces damage taken by 20%, and boosts Striker characters' ATK by 600",
+        "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.6x, boosts their chance of landing on own type slot, reduces damage taken by 20%, boosts STR-type Striker characters' ATK by a further 1.2x, and boosts Striker characters' ATK by 600",
+        "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.6x, HP by 1.3x, boosts their chance of landing on own type slot, reduces damage taken by 20%, boosts STR-type Striker characters' ATK by a further 1.2x, and boosts Striker characters' ATK by 600, and if crew uses a Special to boost base ATK, extends the duration of that boost by 1 turn and further increases the effect by +250 (stackable with other further raising effects)",
       ],
       cd: ['-', 11],
       special: [
         '-',
-        "Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, and heals crew by 5,000 HP at end of turn for 3 turns",
+        "Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, heals crew by 5,000 HP at end of turn for 3 turns, and further increases crew's base ATK boost by +250",
       ],
     },
   },

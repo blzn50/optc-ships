@@ -62,10 +62,10 @@ export const units: ShipOverview[] = [
     colaCount: 15202,
     superColaCount: 20,
     effect:
-      "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.5x, HP by 1.3x, boosts their chance of landing on own type slot, reduces damage taken by 20%, and boosts Striker characters' ATK by 600",
+      "Reduces Striker characters' Special charge time by 1 turn at start of quest, boosts their ATK by 1.6x, HP by 1.3x, boosts their chance of landing on own type slot, reduces damage taken by 20%, boosts STR-type Striker characters' ATK by a further 1.2x, and boosts Striker characters' ATK by 600, and if crew uses a Special to boost base ATK, extends the duration of that boost by 1 turn and further increases the effect by +250 (stackable with other further raising effects)",
     hasSpecial: 'afterMRank5',
     special:
-      "Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, and heals crew by 5,000 HP at end of turn for 3 turns",
+      "Greatly reduces a portion of each enemy's dealt damage that exceeds 3,000 for 1 turn, heals crew by 5,000 HP at end of turn for 3 turns, and further increases crew's base ATK boost by +250",
   },
   {
     id: 7,
