@@ -21,8 +21,8 @@ export function Ships() {
     if (dbVersion < DB_VERSION) {
       setTimeout(() => {
         toast({
-          title: 'Update: 26 Sep 2026',
-          description: 'Rocketman update',
+          title: 'Update: 26 Dec 2026',
+          description: 'Miss love duck and Giant koi update',
         });
       }, 500);
       // update local storage
