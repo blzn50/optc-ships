@@ -23,3 +23,5 @@ pnpm-debug.log*
 .vscode
 
 scripts
+
+e2e

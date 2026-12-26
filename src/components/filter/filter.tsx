@@ -61,15 +61,13 @@ export const FilterComponent: React.FC = () => {
     buildFilterStructure(),
   );
 
-  // Auto-close filter on larger screens
+  // Auto-open filter on larger screens
   useEffect(() => {
     const handleResize = () => {
       // On xl screens and above, keep filter open by default
       if (window.innerWidth >= 1280) {
         // xl breakpoint
         isFilterOpen.set(true);
-      } else {
-        isFilterOpen.set(false);
       }
     };
 
@@ -162,14 +160,13 @@ export const FilterComponent: React.FC = () => {
       <div className="absolute -top-[4.5rem] xl:top-0 -left-2 w-full h-full max-xl:pt-3 xl:pt-1">
         {/* Filter Sidebar */}
         <div
-          className={`fixed z-50 
-          transition-transform duration-300 ease-in-out
+          className={`fixed top-0 xl:top-[auto] z-50 transition-transform duration-300 ease-in-out
           md:w-1/2 w-full h-full max-w-md
           xl:fixed xl:transform-none xl:max-w-full xl:w-[19rem] 2xl:w-[23rem]
           ${$isFilterOpen ? 'translate-x-0' : '-translate-x-[140%]'}
         `}
         >
-          <div className="w-full h-full bg-white dark:bg-gray-900 rounded-r-lg border-r border-gray-200 dark:border-gray-700 shadow-lg xl:shadow-sm xl:rounded-lg xl:border xl:h-auto">
+          <div className="w-full h-full bg-white dark:bg-gray-900 rounded-r-lg border-r border-gray-200 dark:border-gray-700 shadow-lg xl:shadow-sm xl:rounded-lg xl:border xl:h-auto xl:min-h-[calc(100dvh-70px)] overscroll-contain">
             {/* Header */}
             <div className="p-4 border-b border-gray-200 dark:border-gray-700">
               <div className="flex items-center justify-between">
@@ -218,7 +215,7 @@ export const FilterComponent: React.FC = () => {
             </div>
 
             {/* Filter List */}
-            <div className="p-2 h-[calc(100dvh-224px)] sm:h-[calc(100dvh-176px)] xl:max-h-[calc(100dvh-244px)] overflow-y-auto">
+            <div className="p-2 h-[calc(100dvh-224px)] sm:h-[calc(100dvh-176px)] xl:max-h-[calc(100dvh-244px)] overflow-y-auto overscroll-contain">
               {filterStructure.map((category) => (
                 <FilterItemComponent
                   key={category.id}
